@@ -1,3 +1,5 @@
+An Intelligent Multimodal Educational Video Summarizer
+
 An Intelligent System for Extracting and Classifying Relevant Segments of Multimedia Content
 
 The **Intelligent Multimodal Educational Video Summarizer** is a machine learning-based system designed to transform lengthy educational videos into shorter, more focused learning experiences.
