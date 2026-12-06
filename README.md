@@ -1,0 +1,1 @@
+# An-Intelligent-System-For-Extracting-and-Classifying-Relavant-Segments-From-Multimedia-Content
